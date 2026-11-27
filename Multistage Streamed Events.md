@@ -15,3 +15,6 @@ Or this for a pulling stage.
 ![[Pasted image 20261127132730.jpg]]
 Ai is so stupid. Anyway, agility game. This incentivizes having a larger guild. It’s technically possible to win solo but 10v 1 in the agility game makes it unrealistic. Mostly is an application of 100 meter sprint. 
 
+
+![[Pasted image 20261127134802.jpg]]
+Something like this for jumps 
