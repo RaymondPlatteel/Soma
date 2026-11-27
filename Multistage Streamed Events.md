@@ -4,3 +4,7 @@ Needs to test many of the assessments application. Should combine tests ideally.
 
 It’s never allowed to BE the exercise or related to exercises. 
 
+![[Pasted image 20261127132043.jpg]]
+
+Something like this tests pull-up endurance but is actually viewable. Nobody wants to watch pull-ups but people would watch them try to escape a hole.
+
